@@ -1,0 +1,6 @@
+[submodule "robot-hat"]
+	path = robot-hat
+	url = git@github.com:fjctp/robot-hat.git
+[submodule "picrawler"]
+	path = picrawler
+	url = git@github.com:fjctp/picrawler.git
